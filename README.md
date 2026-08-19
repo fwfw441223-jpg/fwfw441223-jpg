@@ -74,7 +74,7 @@ I am passionate about transforming raw data into actionable insights and buildin
 
 - 💼 https://www.linkedin.com/in/faizullah-wazir-4250633a9?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - 📧 fwfw441223@gmail.com
-- 💻 GitHub: [github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- 💻 GitHub: [[github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)](https://github.com/fwfw441223-jpg)
 
 ---
 
